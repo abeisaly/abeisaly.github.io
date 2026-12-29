@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Villa 4 · Caso · Faisal Alahdab</title>
+  <meta name="description"
+    content="Cómo diseñé la web de venta de la Villa 4 en Pinares de San Antón, Málaga: un vuelo de cámara renderizado en Blender que avanza con el scroll.">
+  <meta property="og:title" content="Villa 4 · Pinares de San Antón · Faisal Alahdab">
+  <meta property="og:description" content="Web de venta de una villa de lujo con un recorrido renderizado en Blender que avanza con el scroll.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://abeisaly.github.io/img/villa4/poster.jpg">
+  <meta name="theme-color" content="#120a26">
+
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%236d28d9'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='Arial' font-weight='900'>F</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Schibsted+Grotesk:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="es" href="https://abeisaly.github.io/villa4.html">
+  <link rel="alternate" hreflang="en" href="https://abeisaly.github.io/en/villa4.html">
+</head>
+
+<body class="pagina-caso">
+
+  <header class="cabecera">
+    <a class="marca" href="index.html">Faisal Alahdab</a>
+    <nav aria-label="Secciones">
+      <ul class="menu">
+        <li><a href="index.html#proyectos">Proyectos</a></li>
+        <li><a href="en/villa4.html" lang="en" hreflang="en">EN</a></li>
+        <li><a href="#contacto-caso" class="menu-contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="caso-portada">
+      <a class="caso-volver" href="index.html#proyectos">Volver a los proyectos</a>
+      <h1>Villa 4 · Pinares de San Antón</h1>
+      <p class="caso-entradilla">Una web de venta para una villa de lujo en los montes de Málaga, que empieza con un vuelo de cámara por la casa renderizado en Blender y movido con el scroll.</p>
+      <div class="caso-video">
+        <video src="img/villa4/tour.mp4" poster="img/villa4/poster.jpg" autoplay muted loop playsinline preload="metadata"
+          aria-label="Recorrido de cámara por la Villa 4, renderizado en Blender"></video>
+      </div>
+      <dl class="caso-ficha">
+        <div><dt>Tipo</dt><dd>Web de venta de una propiedad</dd></div>
+        <div><dt>Idiomas</dt><dd>Español e inglés</dd></div>
+        <div><dt>Herramientas</dt><dd>Blender, HTML, CSS, JavaScript, PHP</dd></div>
+        <div><dt>Lo que hice</dt><dd>Escena 3D, render, diseño y programación</dd></div>
+      </dl>
+    </section>
+
+    <section class="caso-bloque">
+      <h2>El reto</h2>
+      <div class="caso-texto">
+        <p>Una villa de lujo se vende a gente que muchas veces todavía no ha estado allí, y que la descubre desde el móvil. Las fotos enseñan las habitaciones, pero no cuentan lo más importante: dónde está la casa, cómo se llega y qué se ve desde dentro.</p>
+        <p>La web tenía que transmitir eso en los primeros segundos y, después, dar al comprador todo lo que necesita para pedir una visita.</p>
+      </div>
+    </section>
+
+    <section class="caso-bloque">
+      <h2>La idea</h2>
+      <div class="caso-texto">
+        <p>Empezar la web volando. La cámara sale desde la bahía, cruza la urbanización, llega a la casa y entra en ella, y es el visitante quien la mueve al bajar por la página. Primero se siente el lugar; los datos vienen después.</p>
+      </div>
+    </section>
+
+    <section class="caso-bloque caso-proceso">
+      <h2>Cómo lo hice</h2>
+      <ol class="caso-pasos">
+        <li>
+          <img src="img/villa4/aereo.jpg" alt="Vista aérea de la urbanización sobre la bahía de Málaga, renderizada en Blender" width="1280" height="720" loading="lazy">
+          <div>
+            <h3>La casa en su sitio</h3>
+            <p>Preparé la escena en Blender con el modelo 3D de la casa y la coloqué sobre el terreno real de la urbanización, con la bahía al fondo y la luz baja del atardecer.</p>
+          </div>
+        </li>
+        <li>
+          <img src="img/villa4/llegada.jpg" alt="La fachada de cristal y bronce de la villa, junto a la piscina" width="1280" height="720" loading="lazy">
+          <div>
+            <h3>Un vuelo de cámara</h3>
+            <p>Diseñé un recorrido continuo, de la bahía a la casa y de la piscina al salón, y lo rendericé como 360 fotogramas. Para el móvil hay una segunda versión, más ligera, para que cargue rápido con datos.</p>
+          </div>
+        </li>
+        <li>
+          <img src="img/villa4/interior.jpg" alt="El salón de la villa, con sofás blancos y una mesa de madera tallada" width="1280" height="720" loading="lazy">
+          <div>
+            <h3>El scroll mueve la cámara</h3>
+            <p>La web carga los fotogramas por adelantado y muestra en cada momento el que corresponde a lo que has bajado. Así el visitante controla el recorrido con el dedo, a su ritmo, hacia delante y hacia atrás.</p>
+          </div>
+        </li>
+        <li>
+          <img src="img/villa4/ladera.jpg" alt="La villa vista desde el aire, escalonada sobre la ladera" width="1280" height="720" loading="lazy">
+          <div>
+            <h3>Todo lo demás, después</h3>
+            <p>Tras el recorrido vienen la residencia, la galería, los planos por planta, los acabados y un formulario de visitas privadas que envía cada solicitud por email al vendedor.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="caso-bloque">
+      <h2>Lo que incluye la web</h2>
+      <ul class="caso-lista">
+        <li>Recorrido de cámara controlado con el scroll, con versión para móvil</li>
+        <li>Toda la web en español e inglés, con cambio de idioma en un toque</li>
+        <li>Galería de la casa habitación por habitación</li>
+        <li>Planos por planta y ficha con superficies y acabados</li>
+        <li>Formulario de visitas privadas que llega por email</li>
+        <li>Aviso legal en los dos idiomas, como pide la ley española</li>
+        <li>Vista previa cuidada al compartir el enlace por WhatsApp o redes</li>
+      </ul>
+    </section>
+
+    <section class="caso-cierre" id="contacto-caso">
+      <h2>¿Quieres algo así para tu propiedad o tu negocio?</h2>
+      <p>Cuéntame qué tienes en mente y te digo cómo lo haría.</p>
+      <a class="enlace enlace-claro" href="mailto:ahhdabfaisal@outlook.com">ahhdabfaisal@outlook.com</a>
+    </section>
+
+  </main>
+
+</body>
+
+</html>

@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faisal Alahdab · Portfolio</title>
+  <meta name="description"
+    content="Faisal Alahdab, web developer in Málaga, Spain. I design websites and build AI assistants and automations for businesses.">
+  <meta property="og:title" content="Faisal Alahdab · Websites and AI assistants for businesses">
+  <meta property="og:description" content="Websites that bring in customers, and AI assistants that answer, take bookings and reply on WhatsApp by themselves.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://abeisaly.github.io/foto.jpg">
+  <meta name="theme-color" content="#120a26">
+
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%236d28d9'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='Arial' font-weight='900'>F</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Schibsted+Grotesk:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="../styles.css">
+  <script src="script.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Faisal Alahdab","jobTitle":"Web developer","address":{"@type":"PostalAddress","addressLocality":"Málaga","addressCountry":"ES"},"email":"mailto:ahhdabfaisal@outlook.com","sameAs":["https://www.linkedin.com/in/faisal-alahdab","https://github.com/abeisaly"]}
+  </script>
+  <link rel="alternate" hreflang="es" href="https://abeisaly.github.io/">
+  <link rel="alternate" hreflang="en" href="https://abeisaly.github.io/en/">
+</head>
+
+<body>
+
+  <a class="saltar" href="#proyectos">Skip to projects</a>
+
+  <header class="cabecera">
+    <a class="marca" href="#">Faisal Alahdab</a>
+    <nav aria-label="Sections">
+      <ul class="menu">
+        <li><a href="#proyectos">Projects</a></li>
+        <li class="menu-extra"><a href="#calculadora">Do the math</a></li>
+        <li class="menu-extra"><a href="#demo">Try it</a></li>
+        <li><a href="../" lang="es" hreflang="es">ES</a></li>
+        <li><a href="#contacto" class="menu-contacto">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="viaje" aria-label="How my virtual assistant works">
+      <div class="escenario">
+
+        <canvas class="suelo" aria-hidden="true"></canvas>
+
+        <div class="mundo">
+
+          <div class="capa" style="--z:-1600px">
+            <div class="capa-texto">
+              <p class="hora">23:40</p>
+              <h2>The phone rings. The business is closed.</h2>
+              <p>A customer wants to book for tomorrow. Normally that call is lost.</p>
+            </div>
+            <div class="telefono" aria-hidden="true">
+              <div class="cara cara-delante pantalla-llamada">
+                <p class="llamada-estado">Incoming call</p>
+                <div class="llamada-avatar">?</div>
+                <p class="llamada-numero">+34 6•• ••• •••</p>
+                <div class="llamada-botones"><span class="colgar"></span><span class="descolgar"></span></div>
+              </div>
+              <div class="cara cara-detras"></div>
+              <div class="cara cara-lado cara-izq"></div>
+              <div class="cara cara-lado cara-der"></div>
+            </div>
+          </div>
+
+          <div class="capa" style="--z:-3400px">
+            <div class="capa-texto">
+              <p class="hora">23:40</p>
+              <h2>Nobody picks up. The AI answers.</h2>
+              <p>My assistant understands the request, asks for whatever is missing and talks like a person.</p>
+            </div>
+            <div class="chat3d" aria-hidden="true">
+              <p class="burbuja cliente" style="--d:0">Hi, do you have a slot tomorrow at 8?</p>
+              <p class="burbuja ia" style="--d:1">Yes, there is one place left at 8:00. What name is it for?</p>
+              <p class="burbuja cliente" style="--d:2">Laura.</p>
+              <p class="burbuja ia" style="--d:3">Done, Laura. I'm sending you the confirmation.</p>
+            </div>
+          </div>
+
+          <!-- ESCENA 3 · Agenda: la casilla nueva "sale" hacia la cámara -->
+          <div class="capa" style="--z:-5200px">
+            <div class="capa-texto">
+              <p class="hora">23:41</p>
+              <h2>The booking writes itself down.</h2>
+              <p>It checks for a free slot and saves the appointment in the calendar. No paper, no double bookings.</p>
+            </div>
+            <div class="agenda3d" aria-hidden="true">
+              <p class="agenda-dia">Tomorrow</p>
+              <div class="casilla"><b>7:00</b> Taken</div>
+              <div class="casilla nueva"><b>8:00</b> Laura</div>
+              <div class="casilla"><b>9:00</b> Free</div>
+              <div class="casilla"><b>10:00</b> Taken</div>
+              <div class="casilla"><b>11:00</b> Free</div>
+            </div>
+          </div>
+
+          <!-- ESCENA 4 · WhatsApp -->
+          <div class="capa" style="--z:-7000px">
+            <div class="capa-texto">
+              <p class="hora">23:41</p>
+              <h2>And the customer gets a WhatsApp.</h2>
+              <p>Confirmed on the spot. The next morning, the owner finds the work already done.</p>
+            </div>
+            <div class="telefono" aria-hidden="true">
+              <div class="cara cara-delante pantalla-whatsapp">
+                <p class="wa-cabecera">Bookings</p>
+                <p class="wa-mensaje">Hi, Laura! Your booking for tomorrow at 8:00 is confirmed. If you can't make it, reply CANCEL.<span class="wa-hora">23:41 ✓✓</span></p>
+              </div>
+              <div class="cara cara-detras"></div>
+              <div class="cara cara-lado cara-izq"></div>
+              <div class="cara cara-lado cara-der"></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Sombra de niebla por encima del mundo: oscurece los bordes y el horizonte -->
+        <div class="niebla" aria-hidden="true"></div>
+
+        <!-- PORTADA: tu nombre sobre un fondo de cuadraditos blancos.
+             Al bajar, el nombre vuela hacia ti y los cuadraditos desaparecen
+             uno a uno al azar, descubriendo el mundo 3D de detrás. -->
+        <div class="intro">
+          <div class="intro-pixeles" aria-hidden="true"></div>
+          <h1 class="nombre" data-ajustar="0.3">
+            <span class="solo-lectores">Faisal Alahdab</span>
+            <span class="nombre-linea linea-ajustable" aria-hidden="true"><span style="--i:0">F</span><span
+                style="--i:1">A</span><span style="--i:2">I</span><span style="--i:3">S</span><span
+                style="--i:4">A</span><span style="--i:5">L</span></span>
+            <span class="nombre-linea linea-ajustable" aria-hidden="true"><span style="--i:6">A</span><span
+                style="--i:7">L</span><span style="--i:8">A</span><span style="--i:9">H</span><span
+                style="--i:10">D</span><span style="--i:11">A</span><span style="--i:12">B</span></span>
+          </h1>
+          <div class="intro-pie">
+            <img src="../foto.jpg" alt="Photo of Faisal Alahdab" width="64" height="64">
+            <p>I design websites and build AI assistants so businesses can answer, book and sell on their own. Web developer in Málaga, Spain.</p>
+            <p class="intro-bajar">Scroll to see it</p>
+          </div>
+        </div>
+
+        <!-- Barra de progreso del viaje -->
+        <div class="progreso" aria-hidden="true"><span></span></div>
+
+      </div>
+    </section>
+
+    <!-- ================= MANIFIESTO ================= -->
+    <section class="manifiesto" aria-labelledby="titulo-manifiesto">
+      <p class="etiqueta revelar">Web developer in Málaga, Spain</p>
+      <h2 id="titulo-manifiesto" class="manifiesto-frase revelar">
+        I make your business <em>answer, book and sell</em> even when you're not there.
+      </h2>
+      <div class="manifiesto-botones revelar">
+        <a class="boton boton-lleno" href="#calculadora">Work out what you lose</a>
+        <a class="boton" href="#demo">Try it yourself</a>
+        <a class="boton" href="#proyectos">See projects</a>
+      </div>
+    </section>
+
+    <div class="cinta" aria-hidden="true">
+      <div class="cinta-pista">
+        <span>Custom websites</span><span>AI assistants</span><span>Automations</span><span>iPhone apps</span><span>3D on the web</span>
+        <span>Custom websites</span><span>AI assistants</span><span>Automations</span><span>iPhone apps</span><span>3D on the web</span>
+      </div>
+    </div>
+
+    <!-- ================= CALCULADORA ================= -->
+    <section class="calculadora" id="calculadora" aria-labelledby="titulo-calc">
+      <div class="calc-texto revelar">
+        <h2 class="titulo-seccion" id="titulo-calc">Do the math</h2>
+        <p class="calc-frase">What does an unanswered phone cost you?</p>
+        <p class="calc-nota">Set the sliders to match your business. The sum is done right here, in your browser.</p>
+      </div>
+      <form class="calc-panel revelar" onsubmit="return false">
+        <label class="calc-campo">
+          <span>Calls you can't answer each week <output id="o-llamadas">10</output></span>
+          <input type="range" id="c-llamadas" min="0" max="60" value="10">
+        </label>
+        <label class="calc-campo">
+          <span>Out of 10, how many would end in a booking or sale <output id="o-cierre">3</output></span>
+          <input type="range" id="c-cierre" min="1" max="10" value="3">
+        </label>
+        <label class="calc-campo calc-ticket">
+          <span>What a customer spends on average</span>
+          <span class="calc-euros"><input type="number" id="c-ticket" min="1" max="5000" value="30" inputmode="numeric"> €</span>
+        </label>
+        <div class="calc-resultado" aria-live="polite">
+          <p>You miss out on, every month</p>
+          <p class="calc-cifra"><span id="r-mes">0</span> €</p>
+          <p class="calc-ano">That's <b id="r-ano">0 €</b> a year. An assistant answers all those calls.</p>
+          <a class="boton boton-lleno" href="#demo">See how it wins them back</a>
+        </div>
+      </form>
+    </section>
+
+    <!-- ================= DEMO ================= -->
+    <section class="demo" id="demo" aria-labelledby="titulo-demo">
+      <div class="demo-intro revelar">
+        <h2 class="titulo-seccion" id="titulo-demo">Try it yourself</h2>
+        <p class="demo-frase">Book the way one of your customers would.</p>
+        <p class="demo-nota">This is a simulated demo: nothing is sent anywhere. It shows what the assistant I build for businesses feels like.</p>
+      </div>
+      <div class="demo-zona revelar">
+        <div class="demo-chat" aria-label="Demo booking chat">
+          <div class="demo-cabeza"><span class="va-punto"></span><b id="demo-negocio">Bookings</b><span class="demo-sello">Demo</span></div>
+          <div class="demo-mensajes" aria-live="polite"></div>
+          <div class="demo-opciones"></div>
+        </div>
+        <div class="demo-agenda" aria-label="Business calendar">
+          <p class="demo-agenda-titulo">Business calendar</p>
+          <p class="demo-agenda-dia">Pick a day in the chat</p>
+          <ul class="demo-huecos"></ul>
+          <div class="demo-wa" hidden>
+            <p class="demo-wa-de">WhatsApp · Bookings</p>
+            <p class="demo-wa-texto"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TU NEGOCIO ================= -->
+    <section class="configurador" id="tu-negocio" aria-labelledby="titulo-conf">
+      <div class="conf-mandos revelar">
+        <h2 class="titulo-seccion" id="titulo-conf">Your business, in 10 seconds</h2>
+        <p class="conf-frase">Type your business name and see how it could look.</p>
+        <label class="conf-campo">
+          <span>Business name</span>
+          <input type="text" id="n-nombre" maxlength="28" placeholder="For example: Carmen's Hair Salon" autocomplete="organization">
+        </label>
+        <fieldset class="conf-campo">
+          <legend>Type of business</legend>
+          <div class="conf-tipos">
+            <button type="button" data-tipo="peluqueria" aria-pressed="true">Hair salon</button>
+            <button type="button" data-tipo="restaurante" aria-pressed="false">Restaurant</button>
+            <button type="button" data-tipo="gimnasio" aria-pressed="false">Gym</button>
+            <button type="button" data-tipo="clinica" aria-pressed="false">Clinic</button>
+            <button type="button" data-tipo="tienda" aria-pressed="false">Shop</button>
+          </div>
+        </fieldset>
+        <fieldset class="conf-campo">
+          <legend>Brand color</legend>
+          <div class="conf-colores">
+            <button type="button" data-color="#6d28d9" style="--c:#6d28d9" aria-label="Violet" aria-pressed="true"></button>
+            <button type="button" data-color="#0f766e" style="--c:#0f766e" aria-label="Teal" aria-pressed="false"></button>
+            <button type="button" data-color="#c2410c" style="--c:#c2410c" aria-label="Orange" aria-pressed="false"></button>
+            <button type="button" data-color="#be185d" style="--c:#be185d" aria-label="Pink" aria-pressed="false"></button>
+            <button type="button" data-color="#1d4ed8" style="--c:#1d4ed8" aria-label="Blue" aria-pressed="false"></button>
+            <button type="button" data-color="#18181b" style="--c:#18181b" aria-label="Black" aria-pressed="false"></button>
+          </div>
+        </fieldset>
+        <p class="conf-aviso">This is an automatic sketch to give you an idea. Your real website is designed from scratch.</p>
+      </div>
+
+      <div class="conf-vista revelar" aria-label="Website preview">
+        <div class="nav-falso">
+          <span></span><span></span><span></span>
+          <p class="url-falsa"><span id="v-url">yourbusiness</span>.com</p>
+        </div>
+        <div class="web-falsa">
+          <div class="wf-menu"><b id="v-marca">Your business</b><span>Home</span><span>Services</span><span class="wf-boton-menu" id="v-cta-menu">Book now</span></div>
+          <div class="wf-portada">
+            <p class="wf-tipo" id="v-tipo">Hair salon</p>
+            <p class="wf-nombre" id="v-nombre">Your business</p>
+            <p class="wf-lema" id="v-lema">Your next haircut, one tap away.</p>
+            <div class="wf-botones"><span class="wf-cta" id="v-cta">Book now</span><span class="wf-wa">WhatsApp</span></div>
+          </div>
+          <div class="wf-servicios" id="v-servicios"></div>
+          <div class="wf-asistente">
+            <span class="va-punto"></span>
+            <p id="v-saludo">Hi, I'm the assistant at Your business. Shall I book you in?</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= QUÉ HAGO ================= -->
+    <section class="servicios" aria-labelledby="titulo-servicios">
+      <h2 class="titulo-seccion" id="titulo-servicios">What I do</h2>
+      <div class="servicios-lista">
+        <article class="servicio revelar">
+          <span class="servicio-num">01</span>
+          <h3>Websites that bring in customers</h3>
+          <p>I design and code custom websites for businesses: fast, planned for phones first, and made so visitors book, call or ask for a quote.</p>
+          <ul>
+            <li>Online bookings and appointments</li>
+            <li>Menus, catalogs and project galleries</li>
+            <li>Quote forms and a WhatsApp button</li>
+            <li>Local search on Google</li>
+          </ul>
+        </article>
+        <article class="servicio revelar">
+          <span class="servicio-num">02</span>
+          <h3>AI assistants and automations</h3>
+          <p>I connect the tools a business uses so repetitive work does itself, and build assistants that look after customers at any hour.</p>
+          <ul>
+            <li>Assistants that answer calls and WhatsApp</li>
+            <li>Bookings that go straight into the calendar</li>
+            <li>Automatic invoicing and sign-ups</li>
+            <li>Agents that answer using the business's own data</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PROYECTOS ================= -->
+    <section id="proyectos" class="proyectos" aria-labelledby="titulo-proyectos">
+      <div class="proyectos-cabeza">
+        <h2 class="titulo-seccion" id="titulo-proyectos">Projects</h2>
+        <nav class="indice" aria-label="Project index">
+          <a href="#p-villa"><b>01</b> Villa 4</a>
+          <a href="#p-asistente"><b>02</b> AI assistant</a>
+          <a href="#p-gym"><b>03</b> Moverte GYM</a>
+          <a href="#p-amorino"><b>04</b> Amorino Staff</a>
+          <a href="#p-portfolio"><b>05</b> This portfolio</a>
+        </nav>
+      </div>
+
+      <!-- 01 · VILLA -->
+      <article class="caso caso-ancho revelar" id="p-villa">
+        <div class="caso-visual villa-media">
+          <video class="villa-video" src="../img/villa4/tour.mp4" poster="../img/villa4/poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Camera tour of Villa 4, rendered in Blender"></video>
+        </div>
+        <div class="caso-texto">
+          <div class="caso-meta"><span class="caso-num">01</span><span class="estado">Real client · Launching soon</span></div>
+          <h3>Villa 4 · Pinares de San Antón</h3>
+          <p class="punto"><strong>The challenge.</strong> A family asked me for a website to sell their luxury villa in the hills of Málaga. It had to win over buyers who haven't been there yet. They need to feel the house, the light and the views from their phone.</p>
+          <p class="punto"><strong>What I did.</strong> A sales website in Spanish and English that opens with a camera flight through the house, rendered in Blender and driven by scrolling. The gallery, floor plans, finishes and a form to request a private viewing follow.</p>
+          <div class="caso-lado">
+          <details class="como">
+            <summary>How it works</summary>
+            <ol>
+              <li>I set up the scene in Blender with the 3D model of the house, placed on the real terrain of the development, with sunset light over the bay.</li>
+              <li>I rendered the camera flight as 360 frames, with a lighter version for phones.</li>
+              <li>The site shows the frame that matches how far you've scrolled, so visitors control the tour with a finger.</li>
+              <li>Viewing requests reach the seller by email from a PHP form.</li>
+            </ol>
+          </details>
+          <ul class="chips"><li>Blender</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>PHP</li></ul>
+          <a class="boton boton-lleno" href="villa4.html">See the full case</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 · ASISTENTE -->
+      <article class="caso revelar" id="p-asistente">
+        <div class="caso-visual vis-oscuro" aria-hidden="true">
+          <div class="vis-asistente">
+            <div class="va-fila va-llamada"><span class="va-punto"></span>Incoming call · 23:40</div>
+            <p class="va-burbuja va-cliente">Do you have a slot tomorrow at 8?</p>
+            <p class="va-burbuja va-ia">Yes, at 8:00. What name is it for?</p>
+            <div class="va-fila va-agenda"><b>8:00</b> Laura · saved in the calendar</div>
+            <div class="va-fila va-wa">WhatsApp sent ✓✓</div>
+          </div>
+        </div>
+        <div class="caso-texto">
+          <div class="caso-meta"><span class="caso-num">02</span></div>
+          <h3>AI virtual assistant</h3>
+          <p class="punto"><strong>The challenge.</strong> A small business loses customers every time it can't pick up the phone: mid-job, at lunch or at night.</p>
+          <p class="punto"><strong>What I did.</strong> An assistant that answers calls, understands what the customer wants, takes the booking and confirms it on WhatsApp. It's the journey you saw at the top of this page.</p>
+          <details class="como">
+            <summary>How it works</summary>
+            <ol>
+              <li>The call comes in and a conversational AI voice answers.</li>
+              <li>The assistant works out which day and time the customer wants.</li>
+              <li>Make saves the booking in the business calendar.</li>
+              <li>The customer gets the confirmation on WhatsApp right away.</li>
+            </ol>
+          </details>
+          <ul class="chips"><li>Make</li><li>Conversational AI</li><li>WhatsApp</li></ul>
+        </div>
+      </article>
+
+      <!-- 03 · GIMNASIO -->
+      <article class="caso caso-invertido revelar" id="p-gym">
+        <div class="caso-visual vis-claro" aria-hidden="true">
+          <ol class="vis-flujo">
+            <li>New member</li>
+            <li>Record created</li>
+            <li>Invoice issued</li>
+            <li>Tailored offer</li>
+          </ol>
+          <div class="vis-agente">
+            <p class="va-burbuja va-dueno">How many sign-ups this month?</p>
+            <p class="va-burbuja va-ia va-escribiendo"><span></span><span></span><span></span></p>
+          </div>
+        </div>
+        <div class="caso-texto">
+          <div class="caso-meta"><span class="caso-num">03</span><span class="estado">Internship · 2026</span></div>
+          <h3>Automating a gym</h3>
+          <p class="punto"><strong>The challenge.</strong> At Moverte GYM, invoicing and member sign-ups were done by hand, and the business data was spread across several tools.</p>
+          <p class="punto"><strong>What I did.</strong> I automated invoicing and sign-ups, set up personalized offers for members, and built an AI agent the owner can ask about the business in plain words.</p>
+          <details class="como">
+            <summary>How it works</summary>
+            <ol>
+              <li>When someone joins, Make creates their member record and invoice without anyone typing them in.</li>
+              <li>Offers are prepared for each member from their data.</li>
+              <li>The AI agent looks up the gym's data and answers questions like “how many sign-ups this month?”.</li>
+            </ol>
+          </details>
+          <ul class="chips"><li>Make</li><li>AI agents</li><li>APIs</li></ul>
+        </div>
+      </article>
+
+      <!-- 04 · AMORINO STAFF -->
+      <article class="caso revelar" id="p-amorino">
+        <div class="caso-visual vis-crema">
+          <div class="movil">
+            <div class="movil-pantalla">
+              <p class="movil-app">Amorino Staff</p>
+              <div class="movil-modos" role="tablist" aria-label="App versions">
+                <button type="button" role="tab" aria-selected="true" data-modo="equipo">Employee</button>
+                <button type="button" role="tab" aria-selected="false" data-modo="dueno">Owner</button>
+              </div>
+              <div class="movil-vista" data-vista="equipo">
+                <p class="movil-titulo">Team view</p>
+                <span class="hueso"></span><span class="hueso corto"></span><span class="hueso"></span>
+              </div>
+              <div class="movil-vista" data-vista="dueno" hidden>
+                <p class="movil-titulo">Owner view</p>
+                <span class="hueso corto"></span><span class="hueso"></span><span class="hueso corto"></span>
+              </div>
+              <div class="movil-stock">
+                <p>Stock manager</p>
+                <span class="obras">In progress</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="caso-texto">
+          <div class="caso-meta"><span class="caso-num">04</span><span class="estado estado-progreso">In development</span></div>
+          <h3>Amorino Staff · iPhone app</h3>
+          <p class="punto"><strong>The challenge.</strong> Give the team and owner of an Amorino franchise in Málaga their own iPhone tool, built around how the shop works.</p>
+          <p class="punto"><strong>What I did.</strong> An iOS app with two versions: one for employees and one for the owner. I'm now adding a stock manager.</p>
+          <ul class="chips"><li>Swift</li><li>Xcode</li><li>iOS</li></ul>
+        </div>
+      </article>
+
+      <!-- 05 · PORTFOLIO -->
+      <article class="caso caso-invertido revelar" id="p-portfolio">
+        <div class="caso-visual vis-oscuro vis-rejilla" aria-hidden="true">
+          <div class="rejilla-suelo"></div>
+          <div class="rejilla-planos">
+            <span style="--n:0">23:40</span><span style="--n:1">AI</span><span style="--n:2">8:00</span><span style="--n:3">✓✓</span>
+          </div>
+        </div>
+        <div class="caso-texto">
+          <div class="caso-meta"><span class="caso-num">05</span></div>
+          <h3>This portfolio</h3>
+          <p class="punto"><strong>The challenge.</strong> Show what I do instead of describing it.</p>
+          <p class="punto"><strong>What I did.</strong> A 3D website made only with HTML, CSS and JavaScript, no libraries: as you scroll, the camera follows the story of a call that ends in a confirmed booking.</p>
+          <details class="como">
+            <summary>How it works</summary>
+            <ol>
+              <li>Each scene is a plane placed in 3D space with CSS.</li>
+              <li>Scrolling moves the camera, with inertia to keep the motion smooth.</li>
+              <li>On phones the scene rearranges itself, and if the system asks for less motion, everything stays still.</li>
+            </ol>
+          </details>
+          <ul class="chips"><li>HTML</li><li>CSS 3D</li><li>JavaScript</li><li>Canvas</li></ul>
+          <a class="boton" href="#">Watch it again from the start</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ================= CÓMO TRABAJO ================= -->
+    <section class="proceso" aria-labelledby="titulo-proceso">
+      <h2 class="titulo-seccion" id="titulo-proceso">How I work</h2>
+      <ol class="pasos">
+        <li class="revelar"><span>01</span><h3>We talk</h3><p>You tell me how your business works and where time or customers slip away.</p></li>
+        <li class="revelar"><span>02</span><h3>I show you a proposal</h3><p>Before I code anything, you see how it will look and what it will do.</p></li>
+        <li class="revelar"><span>03</span><h3>I build it</h3><p>I code the website or automation and you test it with me before launch.</p></li>
+        <li class="revelar"><span>04</span><h3>We launch and I improve it</h3><p>I put it live and adjust it based on how people really use it.</p></li>
+      </ol>
+    </section>
+
+    <!-- ================= TECNOLOGÍAS Y TRAYECTORIA ================= -->
+    <section class="sobre-mi">
+      <div class="revelar">
+        <h2 class="titulo-seccion">What I work with</h2>
+        <dl class="stack">
+          <div>
+            <dt>Automation and AI</dt>
+            <dd>Make, AI agents, APIs and webhooks, WhatsApp</dd>
+          </div>
+          <div>
+            <dt>Web development</dt>
+            <dd>JavaScript, HTML, CSS, PHP, Java</dd>
+          </div>
+          <div>
+            <dt>Mobile apps</dt>
+            <dd>Swift, Xcode</dd>
+          </div>
+          <div>
+            <dt>Databases</dt>
+            <dd>MySQL, SQL</dd>
+          </div>
+          <div>
+            <dt>Tools</dt>
+            <dd>Git, GitHub, VS Code, Blender</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="revelar">
+        <h2 class="titulo-seccion">Background</h2>
+        <ol class="trayectoria">
+          <li><span class="fecha">2026</span>
+            <p><strong>Internship in automation and AI</strong>, Moverte GYM</p>
+          </li>
+          <li><span class="fecha">2025 – 2027</span>
+            <p><strong>Higher diploma in Web Application Development (CFGS)</strong>, MEDAC Málaga</p>
+          </li>
+          <li><span class="fecha">2024 – 2026</span>
+            <p><strong>Customer service</strong>, Amorino Gelato Málaga</p>
+          </li>
+          <li><span class="fecha">2025</span>
+            <p><strong>Science and Technology high school diploma (Bachillerato)</strong>, IES Luis de Góngora</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section id="contacto" class="contacto">
+      <p class="contacto-intro">Do you have a business, a project or a job I'd be right for? Tell me about it.</p>
+      <a class="contacto-grande" href="mailto:ahhdabfaisal@outlook.com" data-ajustar="0.45"><span
+          class="linea-ajustable">Email me</span></a>
+      <div class="contacto-correo">
+        <span class="correo-texto">ahhdabfaisal@outlook.com</span>
+        <button type="button" class="copiar" data-copiar="ahhdabfaisal@outlook.com">Copy email</button>
+      </div>
+      <div class="contacto-datos">
+        <a href="mailto:ahhdabfaisal@outlook.com">Email</a>
+        <a href="https://www.linkedin.com/in/faisal-alahdab" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/abeisaly" target="_blank" rel="noopener">GitHub</a>
+        <span class="contacto-lugar">In Málaga, Spain</span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>© 2026 Faisal Alahdab</p>
+    <p>Handmade with HTML, CSS and JavaScript. No templates.</p>
+    <a href="#">Back to top ↑</a>
+  </footer>
+
+</body>
+
+</html>
